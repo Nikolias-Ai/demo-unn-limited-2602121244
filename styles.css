@@ -1,0 +1,38 @@
+/* Minimal, clean, readable. No external deps. */
+:root{
+  --bg:#0b1020;
+  --card:#121a33;
+  --text:#e8ecff;
+  --muted:#b9c1ff;
+  --accent:#7c5cff;
+  --accent2:#33d0ff;
+}
+*{box-sizing:border-box;}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#070a14);color:var(--text);}
+.container{max-width:1100px;margin:0 auto;padding:0 20px;}
+.hero{padding:70px 0 55px;background:radial-gradient(900px 400px at 20% 0%,rgba(124,92,255,.35),transparent),radial-gradient(900px 400px at 80% 0%,rgba(51,208,255,.25),transparent);border-bottom:1px solid rgba(255,255,255,.08)}
+.brand{font-weight:800;letter-spacing:.5px;opacity:.95;margin-bottom:14px;}
+.hero h1{font-size:44px;line-height:1.05;margin:0 0 12px;}
+.sub{max-width:62ch;color:var(--muted);font-size:18px;line-height:1.5;margin:0 0 22px;}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px;}
+.btn{display:inline-block;padding:12px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.14);text-decoration:none;color:var(--text);background:rgba(255,255,255,.04)}
+.btn:hover{transform:translateY(-1px);transition:.15s;}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));border:none;color:#050814;font-weight:700;}
+.meta{color:rgba(232,236,255,.75);font-size:13px;}
+.section{padding:55px 0;}
+.section.alt{background:rgba(255,255,255,.03);border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)}
+.section h2{font-size:28px;margin:0 0 18px;}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.card h3{margin:0 0 8px;font-size:18px;}
+.card p{margin:0;color:rgba(232,236,255,.78);line-height:1.5}
+.ticks{margin:14px 0 0;padding-left:18px;color:rgba(232,236,255,.78)}
+.form{max-width:520px;display:grid;gap:12px}
+label{display:grid;gap:6px;color:rgba(232,236,255,.85)}
+input,textarea{padding:12px 12px;border-radius:14px;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.25);color:var(--text);}
+.footer{padding:22px 0;color:rgba(232,236,255,.75)}
+.tiny{font-size:12px;color:rgba(232,236,255,.65)}
+@media (max-width: 900px){
+  .hero h1{font-size:36px;}
+  .cards{grid-template-columns:1fr;}
+}
